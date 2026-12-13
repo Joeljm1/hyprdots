@@ -26,3 +26,11 @@ hl.layer_rule({
 	blur = true,
 	blur_popups = true,
 })
+hl.window_rule({
+	name = "yazi-picker",
+	match = { title = "^filepicker$" },
+	float = true,
+	size = { "(monitor_w*0.6)", "(monitor_h*0.7)" },
+	stay_focused = true, -- keeps focus locked on it until closed/quit
+	dim_around = true, -- optional: dims everything behind it like a
+})
